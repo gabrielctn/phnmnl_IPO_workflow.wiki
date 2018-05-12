@@ -95,6 +95,8 @@ work_dir
 Get the current galaxy api key from the interface in your browser in the "User" -> "Settings" -> "Manage API key" page.  
 
 ### Run the script  
+
+Make sure to adapt the galaxy api key and url with your own to point out to your PhenoMeNal Galaxy instance.  
 ```
 $ scripts/run_ipo_workflow.R \
       study_path="studies"\
@@ -106,4 +108,28 @@ $ scripts/run_ipo_workflow.R \
       galaxy_key="c3dc2a5d3aefa6dbf3ab459095b4498d"
 ```
 
-The results will appear in the registered history on Galaxy and on the "results" folder locally, in the folder "output".
+## Output  
+
+The API does not compare the resulting files with expected ones
+```
+----------------------------------------------------------------------
+Ran 1 test in 1600.722s
+
+OK
+2018-05-12 19:30:31,667 [wft4galaxy.app.runner] [DEBUG]  wft4galaxy.run_tests exiting with code: 0
+```
+
+The results will appear in the registered histories on Galaxy (browser) and on the "results" folder locally, in the folder "output".  
+Example with MTBLS217:  
+```
+# assay NEG
+$ ls output/MTBLS117/a_mtbls117_DIMS_NEG_mass_spectrometry/results/ipo/
+best_xcmsSet.RData  ipo4xcmsSet.log.txt             IPO_parameters4xcmsSet.tsv  run_instrument_infos.tsv
+ipo4retcor.log.txt  IPO_parameters4retcorGroup.tsv  resultPeakpicking.RData
+# assay POS
+$ ls output/MTBLS117/a_mtbls117_DIMS_POS_mass_spectrometry/results/ipo/
+best_xcmsSet.RData  ipo4xcmsSet.log.txt             IPO_parameters4xcmsSet.tsv  run_instrument_infos.tsv
+ipo4retcor.log.txt  IPO_parameters4retcorGroup.tsv  resultPeakpicking.RData
+
+```
+
