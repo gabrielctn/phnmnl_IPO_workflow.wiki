@@ -10,7 +10,7 @@ You can go see the [PhenoMeNal documentation](https://github.com/phnmnl/phenomen
 
 ## Set up the local PhenoMeNal Galaxy environment on Minikube
 
-**Check out my galaxy-k8s repo (branch develop)**  
+**Check out the galaxy-k8s repo (branch develop)**  
 ```
 git clone https://github.com/phnmnl/container-galaxy-k8s-runtime 
 cd container-galaxy-k8s-runtime`  
