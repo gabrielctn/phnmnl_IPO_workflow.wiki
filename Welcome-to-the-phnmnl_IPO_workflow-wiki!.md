@@ -1,5 +1,3 @@
-# Welcome to the phnmnl_IPO_workflow wiki!
-
 This is a full run through steps to test locally the IPO workflow (peak picking and retention time correction + grouping optimization) with wft4galaxy api.
 
 ---
