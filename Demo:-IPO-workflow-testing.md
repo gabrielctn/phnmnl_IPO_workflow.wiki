@@ -39,7 +39,7 @@ eval $(minikube docker-env)
 docker build -t galaxy-test .
 ```
 
-**Since the latest version of kubernetes (v0.26.1) you need to set an admin role otherwise no job can be launched**  
+**Since the version v0.26.1 of kubernetes you need to set an admin role, otherwise no job can be launched**  
 ```
 kubectl create clusterrolebinding add-on-cluster-admin --clusterrole=cluster-admin --serviceaccount=default:default
 ```
